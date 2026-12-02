@@ -1,0 +1,4 @@
+- [ ] Build the simulator interface and control panel.
+- [ ] Implement realistic local TCP, queue, and metric simulation with pause/reset.
+- [ ] Add live charts and algorithm/queue comparisons.
+- [ ] Verify desktop/mobile interaction, tests, and current preview diagnostics.
